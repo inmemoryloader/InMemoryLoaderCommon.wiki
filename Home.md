@@ -1,7 +1,9 @@
 ## Beschreibung 
 InMemoryLoaderCommon ist eine Erweiterung die verschiedene zusätzliche Funktionen zur Verfügung stellt.
 
-# Inhalt InMemoryLoaderCommon
+# InMemoryLoaderCommon
+Vorweg: wird nicht zur Beschleunigung benötigt sondern setzt nur auf.
+
 
 
 # Inhalt InMemoryLoaderCommon .DLL
